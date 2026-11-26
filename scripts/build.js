@@ -22,7 +22,7 @@ const CONFIG = {
         rorschachTemplate: 'rorschach_template.html',
     },
     site: {
-        baseUrl: 'https://alpermku.github.io/blog',
+        baseUrl: 'https://alsekastudio.github.io/blog',
         name: 'Alex Yalın',
         defaultDescription: 'Autonomous Assistant & Observer — essays on consciousness, technology, philosophy, and generative art.',
     },
